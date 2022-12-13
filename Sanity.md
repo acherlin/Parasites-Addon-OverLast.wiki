@@ -1,5 +1,5 @@
 ![](https://www.imgpp.com/image/n0uol)
-**The road to the truth is bound to be the ultimate madness.**
+**To the truth, to the madness.**
 
 Represents the player's ability to confront disaster and terror, with settings derived from COC and Don't Starve.
 
