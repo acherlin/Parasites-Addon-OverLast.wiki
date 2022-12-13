@@ -21,3 +21,10 @@ High sanity will automatically resist COTH. and FEAR effects, while low sanity w
 
 The sanity gained by eating food can be customized, in the format of item id:meta:points.
 (located in OverLast/OverLast.cfg->Custom->foodSanity)
+
+In addition, below 25 sanity means that the parasities has severely affected your soul, and the Rupter and Moving Flesh will be naturally generated with you.
+
+Low Sanity will gains COTH. IV, Invisibility, Resistance I, Speed II effects, and stronger effect if in a Parasites Infect effect.
+
+When the evolution phase is greater than to 3, the low sanity player will trigger a whisper every minute, gaining blindness and night vision/soul vision effects and increasing the amount of natural evolution by 20 minutes at a time.
+
