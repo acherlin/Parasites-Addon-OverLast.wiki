@@ -1,5 +1,5 @@
 ![](https://www.imgpp.com/image/n0uol)
-The road to the truth is bound to be the ultimate madness.
+**The road to the truth is bound to be the ultimate madness.**
 
 Represents the player's ability to confront disaster and terror, with settings derived from COC and Don't Starve.
 
@@ -16,6 +16,8 @@ The following behaviors increase sanity:
 Staying in bright places and consuming tasty food.
 Acting with teammates and breeding animals.
 successfully rescued teammates and lying in bed and sleeping.
+
+High sanity will automatically resist COTH. and FEAR effects, while low sanity will produce hallucinations. (You can turn off low sanity effects in the client settings).
 
 The sanity gained by eating food can be customized, in the format of item id:meta:points.
 (located in OverLast/OverLast.cfg->Custom->foodSanity)
