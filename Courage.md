@@ -1,4 +1,4 @@
-To the truth, to the madness
+**The Anthem of mankind is the Anthem of courage! The greatness of man is the greatness of courage!**
 
 Represents the player's ability to play when facing Parasites, the higher the courage the more additional Absorption and damage reduction from the parasite.
 
