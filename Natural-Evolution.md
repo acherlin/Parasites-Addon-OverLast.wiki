@@ -5,6 +5,7 @@ The evolutionary mechanism of SRP is punishing. However, most SRP content needs 
 Therefore, overlast added natural evolution and sanity mechanics, in order to experience each phase normally.After evolution phase 3, evolution points will start to increase automatically by percentage until phase 8, when natural evolution will stop.
 
 **Suggestions for players:**
+
 In the default configuration a player takes 4000 minutes (means 66 hours) to fully evolve a phase.
 
 So for single player, I suggest adjusting naturalEvolutionScale to 8.0 or above. If adjusted to 10, it would mean about 6 hours to evolve to the next stage, which would actually be faster because of the sanity.
