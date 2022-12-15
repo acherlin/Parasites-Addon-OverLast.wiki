@@ -1,4 +1,4 @@
-![](https://www.imgpp.com/s1/2022/08/03/logo.png)
+![](https://www.imgpp.com/s1/2022/08/03/evo.png)
 
 The evolutionary mechanism of SRP is punishing. However, most SRP content needs to be revealed at high evolution phase.
 
