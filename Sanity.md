@@ -1,4 +1,4 @@
-[san.png](https://postimg.cc/DWCX3tRp)
+[![san.png](https://i.postimg.cc/26YFhYGY/san.png)](https://postimg.cc/DWCX3tRp)
 **To the truth, to the madness.**
 
 Represents the player's ability to confront disaster and terror, with settings derived from COC and Don't Starve.
