@@ -4,13 +4,17 @@ Starting the World Purification Battle(Final Battle) requires a multiblock struc
 
 At least one layer of beacon structure is required, and the world purification core block should be placed within 6x6x6 of the beacon as the center. 
 
-###The simplest structure
+### The simplest structure
+
 [![simple.png](https://i.postimg.cc/Y9JQ43n8/simple.png)](https://postimg.cc/r0ND3SLt)
+
+
 When the beacon is activated, the structure is automatically generated.
 
 One layer of 11*11 planes composed of cobblestone and obsidian.The structural material will not be replaced. (e.g. Block of Iron/Block of Gold/World Purification Core/Infected Specimen/Cellular Specimen)
 
 ###Difficulty Rules
+
 After version 0.2.6 update, the difficulty mechanism is dynamic difficulty.
 Basic difficulty: number of players / 4 (rounded down).
 
@@ -25,9 +29,11 @@ Difficulty only affects the number of additional mob generated per minute, the n
 (single player , keepInventory is false, used two Infected Specimen and one Cellular Specimen , then the final difficulty is 0 + 1 = 1)
 
 ###Timing Rules 
+
 Final Battle will start timing when they are in the range of an undamaged purification structure.
 
 Damage conditions:
+
 Beacons and the first layer of base Blocks were destroyed.
 
 The floor was damaged.(Need to use cobblestone/ obsidian/ beacon material to repair.)
@@ -41,6 +47,7 @@ The presence of infected block around the beacon will make it less bright, and t
 If obsidian is present around the beacon, it will emit a colored pillar of light.
 
 ### Combat process
+
 There are four stages of battle, each with unique mob types.
 
 Phase I: Purebred Fury
