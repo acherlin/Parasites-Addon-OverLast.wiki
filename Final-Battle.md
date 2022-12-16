@@ -44,6 +44,8 @@ Broadcast alerts when purification beacon structures are damaged and repaired.
 
 In particular, if a player is falls within range of the beacon (if install PlayerRevive mod), the beacon structure is also considered destroyed.
 
+[![beason.png](https://i.postimg.cc/Hxqj795W/beason.png)](https://postimg.cc/ZBLJG3VX)
+
 The presence of infected block around the beacon will make it less bright, and the presence of torches will make it brighter.
 
 If obsidian is present around the beacon, it will emit a colored pillar of light.
