@@ -11,6 +11,8 @@ At least one layer of beacon structure is required, and the world purification c
 
 When the beacon is activated, the structure is automatically generated.
 
+[![site.png](https://i.postimg.cc/fLtJLrVg/site.png)](https://postimg.cc/qhrkDQX8)
+
 One layer of 11*11 planes composed of cobblestone and obsidian.The structural material will not be replaced. (e.g. Block of Iron/Block of Gold/World Purification Core/Infected Specimen/Cellular Specimen)
 
 ### Difficulty Rules
