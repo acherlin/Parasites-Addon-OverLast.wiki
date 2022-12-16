@@ -13,7 +13,7 @@ When the beacon is activated, the structure is automatically generated.
 
 One layer of 11*11 planes composed of cobblestone and obsidian.The structural material will not be replaced. (e.g. Block of Iron/Block of Gold/World Purification Core/Infected Specimen/Cellular Specimen)
 
-###Difficulty Rules
+### Difficulty Rules
 
 After version 0.2.6 update, the difficulty mechanism is dynamic difficulty.
 Basic difficulty: number of players / 4 (rounded down).
@@ -28,7 +28,7 @@ Difficulty only affects the number of additional mob generated per minute, the n
 
 (single player , keepInventory is false, used two Infected Specimen and one Cellular Specimen , then the final difficulty is 0 + 1 = 1)
 
-###Timing Rules 
+### Timing Rules 
 
 Final Battle will start timing when they are in the range of an undamaged purification structure.
 
